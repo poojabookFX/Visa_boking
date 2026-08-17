@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-line;
+  }
+  body {
+    background-color: #F5F5F0;
+    background-image:
+      radial-gradient(circle at 1px 1px, rgba(18,42,75,0.06) 1px, transparent 0);
+    background-size: 22px 22px;
+  }
+  ::selection {
+    background-color: #E1592C;
+    color: #F5F5F0;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  /* Perforated ticket-stub edge, used on boarding-pass style cards */
+  .perforated-right {
+    position: relative;
+  }
+  .perforated-right::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: -1px;
+    bottom: 0;
+    width: 0;
+    border-right: 2px dashed rgba(18,42,75,0.25);
+  }
+
+  .stamp-ring {
+    box-shadow: 0 0 0 3px currentColor, 0 0 0 6px rgba(0,0,0,0);
+  }
+
+  .dotted-route {
+    stroke-dasharray: 2 8;
+    stroke-linecap: round;
+  }
+
+  .clip-ticket {
+    clip-path: polygon(
+      0% 0%, 100% 0%, 100% 100%, 0% 100%
+    );
+  }
+}
+
+@layer components {
+  .eyebrow {
+    @apply font-mono text-[11px] tracking-[0.18em] uppercase text-ink-700/70;
+  }
+}

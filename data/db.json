@@ -1,0 +1,76 @@
+{
+  "users": [
+    {
+      "id": "f3b3fa95-6471-4a4b-b02c-6867386094c5",
+      "name": "pooja",
+      "email": "pooja2112ku@gmail.com",
+      "passwordHash": "$2b$10$mIu1ij42xhidfZ41/xarru5ENZ5JO/TDlTUSnUKHVP0Xgn4FXQcWy",
+      "createdAt": "2026-08-06T08:01:57.367Z"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "dbba7882-10e6-4774-9dc8-40eca333bfb7",
+      "reference": "T2E-QU0HPJ",
+      "countrySlug": "thailand",
+      "countryName": "Thailand",
+      "flag": "🇹🇭",
+      "applicantEmail": "pooja2112ku@gmail.com",
+      "applicantPhone": "7878878787",
+      "travelDate": "2026-08-22",
+      "travelers": [
+        {
+          "fullName": "pooja",
+          "passportNumber": "pooja",
+          "dateOfBirth": "2003-10-22",
+          "nationality": "Indian"
+        }
+      ],
+      "totalPrice": 3299,
+      "status": "pending_documents",
+      "createdAt": "2026-08-06T07:58:54.556Z"
+    },
+    {
+      "id": "f1d94d30-f2d6-4ae2-a868-7bccd6e1be74",
+      "reference": "T2E-RY69H7",
+      "countrySlug": "schengen-france",
+      "countryName": "Schengen (France)",
+      "flag": "🇫🇷",
+      "applicantEmail": "pooja2112ku@gmail.com",
+      "applicantPhone": "7777777777",
+      "travelDate": "2026-08-21",
+      "travelers": [
+        {
+          "fullName": "pooja",
+          "passportNumber": "pooja",
+          "dateOfBirth": "2026-08-21",
+          "nationality": "Indian"
+        }
+      ],
+      "totalPrice": 14999,
+      "status": "pending_documents",
+      "createdAt": "2026-08-06T08:31:49.390Z"
+    },
+    {
+      "id": "440c07fa-1109-4583-8c2c-2132a15514fa",
+      "reference": "T2E-62VHFL",
+      "countrySlug": "united-arab-emirates",
+      "countryName": "United Arab Emirates",
+      "flag": "🇦🇪",
+      "applicantEmail": "pooja.kumari@bookfxorder.com",
+      "applicantPhone": "5577886655",
+      "travelDate": "2026-08-21",
+      "travelers": [
+        {
+          "fullName": "user ",
+          "passportNumber": "user",
+          "dateOfBirth": "2002-02-17",
+          "nationality": "Indian"
+        }
+      ],
+      "totalPrice": 8499,
+      "status": "pending_documents",
+      "createdAt": "2026-08-17T06:49:59.206Z"
+    }
+  ]
+}
